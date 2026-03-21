@@ -1,6 +1,6 @@
 img {
     width: 150px;
-    height: 200px
+    height: 200px;
 }
 
 img:nth-of-type(2){
@@ -9,18 +9,24 @@ img:nth-of-type(2){
 
 img:nth-of-type(3){
     width: 700px;
-    height: 200px
+    height: 200px;
 }
 
 img:nth-of-type(4){
     width: 400px;
-    height: 200px
+    height: 200px;
 }
 
-p:nth-of-type(1){
-    width: 1690px;
-    height: 50px;
-    background-color: #ff0000;
-    color: #ffffff;
+div{
+    margin-bottom: 10px;
     text-align: center;
+    color: white;
+    background-color: red;
+    padding-top: 10px;
+    padding-bottom: 10px;
+}
+
+body {
+    background-image: url(https://png.pngtree.com/png-clipart/20240905/original/pngtree-real-explosion-isolated-on-white-background-png-image_15935817.png);
+    background-size: cover;
 }
